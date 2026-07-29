@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>College Database</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-top">
+                <div class="logo">
+                    <span class="logo-icon">🏛️</span>
+                    <h1>CollegeDB</h1>
+                </div>
+                <div class="status-badge">
+                    <span class="dot"></span>
+                    Live
+                </div>
+            </div>
+            <p class="tagline">Academic Intelligence Dashboard</p>
+        </div>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label for="reportSelect">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12h4l2-6 4 12 2-6 4 6h4"/>
+                    </svg>
+                    Report
+                </label>
+                <select id="reportSelect">
+                    <option value="students">📚 All Students</option>
+                    <option value="faculty">👨‍🏫 All Faculty</option>
+                    <option value="courses">📖 All Courses</option>
+                    <option value="enrollments">📝 All Enrollments</option>
+                    <option value="attendance">✅ All Attendance</option>
+                    <option value="results">🏆 All Results</option>
+                    <option value="department">🏢 Department Report</option>
+                    <option value="semester-summary">📊 Semester Summary</option>
+                    <option value="course-enrollment-stats">📈 Course Enrollment Stats</option>
+                    <option value="highest-marks">⭐ Highest Marks per Course</option>
+                    <option value="avg-marks-per-dept">📉 Avg Marks per Department</option>
+                    <option value="perfect-attendance">💯 Perfect Attendance</option>
+                    <option value="student-scores">🎯 Student Scores</option>
+                    <option value="faculty-course-students">👥 Faculty-Course-Students</option>
+                    <option value="attendance-report">📋 Attendance Report</option>
+                </select>
+            </div>
+            <button id="loadBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M4 4v16h16"/>
+                    <polyline points="20 10 12 18 4 10"/>
+                </svg>
+                Load
+            </button>
+        </div>
+        
+        <div id="output">
+            <div class="empty-state">
+                <div class="empty-icon">📊</div>
+                <h3>No Data Loaded</h3>
+                <p>Select a report and click <span class="highlight">Load</span> to begin</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
